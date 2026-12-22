@@ -65,7 +65,8 @@ The application generates a deterministic medical ID using SHA-256, with a `MED-
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Vishal-S-Nair/psychic-giggle.git
+   git clone https://github.com/Vishal-S-Nair/Tap2Scan.git
+cd Tap2Scan
    ```
 
 2. Open Android Studio.
